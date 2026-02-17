@@ -1,0 +1,65 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+body,
+html {
+  width: 100vw;
+  height: 100vh;
+  background: oklch(97.015% 0.00011 271.152deg);
+  display: flex;
+  flex-flow: column nowrap;
+  justify-content: center;
+  align-items: center;
+}
+
+main {
+  background: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 2em;
+  width: 20em;
+  height: 15em;
+  box-shadow: 4x 4px 10px rgba(0, 0, 0, 0.805);
+  border-radius: 1em;
+  flex-flow: column nowrap;
+  gap: 1em;
+}
+main h1 {
+  font-size: 2rem;
+  font-weight: bold;
+}
+main span a {
+  text-decoration: none;
+  color: oklch(62.3% 0.214 259.815deg);
+}
+main span a:hover {
+  text-decoration: underline;
+}
+main #count {
+  font-size: 1.4rem;
+  font-weight: lighter;
+}
+main button {
+  font-size: 1.1rem;
+  padding: 0.4rem 0.6rem;
+  width: 15rem;
+  background: oklch(70.7% 0.165 254.624deg);
+  border-radius: 1rem;
+  border: none;
+  cursor: pointer;
+  color: white;
+}
+main button:hover {
+  background: oklch(58.855% 0.10878 254.296deg);
+  transition: all ease;
+  transition-duration: 0.1s;
+}
+main button:active {
+  transform: scale(95%);
+}/*# sourceMappingURL=style.css.map */
